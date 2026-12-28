@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LVN DIGITAL CINEMAS SHARE</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">🎬 LVN</div>
+    <h1>LVN DIGITAL CINEMAS SHARE</h1>
+    <p>YOUR PRIVATE CINEMA EXPERIENCE</p>
+  </header>
+
+  <main>
+
+    <!-- PASSWORD SCREEN -->
+    <section id="loginScreen" class="login-box">
+
+      <div class="lock">🔐</div>
+
+      <h2>WELCOME TO LVN CINEMAS</h2>
+
+      <p>Enter your password to continue</p>
+
+      <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter Password"
+      >
+
+      <button onclick="unlockMovie()">
+        ENTER CINEMA
+      </button>
+
+      <p id="errorMessage"></p>
+
+    </section>
+
+    <!-- MOVIE SCREEN -->
+    <section id="movieScreen" class="movie-section" hidden>
+
+      <h2>🎥 NOW PLAYING</h2>
+
+      <div class="movie-card">
+
+        <video id="moviePlayer" controls playsinline preload="metadata">
+          <source src="./movie.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+
+        <h3>LVN CINEMA PRESENTS</h3>
+
+        <p>Enjoy Your Movie Experience!</p>
+
+      </div>
+
+      <button class="logout-button" onclick="logout()">
+        LOG OUT
+      </button>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 LVN DIGITAL CINEMAS SHARE</p>
+    <p>All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
